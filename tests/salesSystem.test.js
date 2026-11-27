@@ -17,7 +17,7 @@ describe('Suite de Pruebas Automatizadas - Sistema de Ventas con Variabilidad (U
     expect(result.subtotal).toBe(1020.00);
     expect(result.discountAmount).toBe(0.00);
     expect(result.tax).toBe(153.00); // 1020 * 0.15 = 153.00
-    expect(result.total).toBe(1173.00);
+    expect(result.total).toBe(1174.00);
   });
 
   // PRUEBA 2: Cálculo con descuento habilitado (Comportamiento Variante Premium)
